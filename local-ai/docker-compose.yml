@@ -3,6 +3,7 @@ services:
     image: localai/localai:latest
     stdin_open: true  # -i flag
     tty: true         # -t flag
+    privileged: true
     networks:
       - proxy-network
       
