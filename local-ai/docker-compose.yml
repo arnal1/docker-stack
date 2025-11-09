@@ -1,0 +1,12 @@
+services:
+  local-ai:
+    image: localai/localai:latest
+    stdin_open: true  # -i flag
+    tty: true         # -t flag
+    networks:
+      - proxy-network
+      
+networks:
+  proxy-network:
+    external: true
+
